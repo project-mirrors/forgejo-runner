@@ -15,7 +15,7 @@ import (
 
 	"code.forgejo.org/forgejo/runner/v13/act/common/gitignore"
 	"code.forgejo.org/forgejo/runner/v13/act/model"
-	"github.com/rhysd/actionlint"
+	actionlint "github.com/jdx/jactionlint/v2"
 )
 
 func (impl *interpreterImpl) contains(search, item reflect.Value) (bool, error) {

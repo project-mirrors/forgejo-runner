@@ -8,7 +8,7 @@ import (
 	"strings"
 
 	"code.forgejo.org/forgejo/runner/v13/act/model"
-	"github.com/rhysd/actionlint"
+	actionlint "github.com/jdx/jactionlint/v2"
 )
 
 type EvaluationEnvironment struct {

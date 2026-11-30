@@ -5,7 +5,7 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/rhysd/actionlint"
+	actionlint "github.com/jdx/jactionlint/v2"
 	"go.yaml.in/yaml/v3"
 )
 

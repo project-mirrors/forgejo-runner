@@ -9,7 +9,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/rhysd/actionlint"
+	actionlint "github.com/jdx/jactionlint/v2"
 	"go.yaml.in/yaml/v3"
 
 	"code.forgejo.org/forgejo/runner/v13/act/exprparser"
